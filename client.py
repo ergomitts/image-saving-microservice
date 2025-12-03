@@ -2,7 +2,7 @@ import zmq
 import json 
 import os
 
-PORT = 1738
+PORT = 1740
 TEST_DIR = str(os.getcwd())
 
 def main():

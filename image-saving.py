@@ -3,7 +3,7 @@ import os
 import json
 from PIL import Image
 
-PORT = 1738
+PORT = 1740
 
 def convert_quality(input_path="", quality="", output_dir="", output_name=""):
     if not os.path.isdir(output_dir):
